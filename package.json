@@ -39,7 +39,7 @@
     "typescript": "7.0.2"
   },
   "name": "miduconf.com",
-  "packageManager": "bun@1.4.2",
+  "packageManager": "bun@1.4.5",
   "type": "module",
   "private": true,
   "scripts": {

@@ -1,0 +1,5 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "bunx bun@1.4.5 install",
+  "buildCommand": "bunx bun@1.4.5 run build"
+}
